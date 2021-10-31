@@ -1,0 +1,1 @@
+[SlideShare Link](https://www.slideshare.net/KevinKoshyVarghese/energy-storage-system-to-reduce-peak-demand-of-domestic-consumers)
